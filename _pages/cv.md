@@ -9,6 +9,9 @@ redirect_from:
 
 {% include base_path %}
 
+Download link for the [French version](https://drive.google.com/file/d/1MTmCzuztaz_zJt7MMOm8l2Oemc0mZrsS/view?usp=sharing){:target="_blank"} \| [English version](https://drive.google.com/file/d/1UaY1siQwOwddCMLKQhjrU1LMo98lWEGT/view?usp=sharing){:target="_blank"}
+
+
 Education
 ======
 * **MRes. in Archaeology**, University of Burgundy Europe, France, 2025<br>
